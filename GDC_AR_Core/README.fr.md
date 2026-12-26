@@ -5,7 +5,7 @@
 Socle commun des parties Arma Reforger de la communauté Grèce de Canards : les mods que tout le monde charge, et les réglages de jeu propres à GDC.
 
 - Workshop : https://reforger.armaplatform.com/workshop/663710CD8BEB01D4-GDCARCore
-- Historique des versions : [CHANGELOG.md](../../CHANGELOG.md), section GDC Core.
+- Historique des versions : [CHANGELOG.md](../CHANGELOG.md), section GDC Core.
 
 ## Mods embarqués (dépendances)
 
@@ -28,7 +28,7 @@ Socle commun des parties Arma Reforger de la communauté Grèce de Canards : les
 - sinon, la version d'ACE Radio de `ActivateVON` passerait avant celle de CVON et réactiverait la voix du jeu de base ;
 - et celle d'ACE Medical de `UpdateConsciousness` remplacerait celle de Reforger Lobby.
 
-La supervision des mods le vérifie (`Tools/ModSync/mod_supervision.py order`).
+La supervision des mods le vérifie (`Tools/ModSync/mod_supervision.py order`, dans le dépôt GDC_AR_Mods).
 
 ## Réglages intégrés à GDC Core
 
@@ -45,4 +45,4 @@ La supervision des mods le vérifie (`Tools/ModSync/mod_supervision.py order`).
 
 ## Licence
 
-Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Sauf l'écusson CPC (`UI/Thumbnails/cpc_badge.*` et `thumbnail.png`), dérivé du magazine *Canard PC* et utilisé avec son autorisation : il n'est pas couvert par cette licence. Détail et exceptions : [LICENSING.md](../../LICENSING.md).
+Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Sauf l'écusson CPC (`UI/Thumbnails/cpc_badge.*` et `thumbnail.png`), dérivé du magazine *Canard PC* et utilisé avec son autorisation : il n'est pas couvert par cette licence. Détail et exceptions : [LICENSING.md](../LICENSING.md).

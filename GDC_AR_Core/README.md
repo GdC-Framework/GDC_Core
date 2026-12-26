@@ -5,7 +5,7 @@ English | [Français](README.fr.md)
 The common base of every Arma Reforger game of the Grèce de canards community: the addons everybody loads, and the game settings specific to GDC.
 
 - Workshop: https://reforger.armaplatform.com/workshop/663710CD8BEB01D4-GDCARCore
-- Version history: [CHANGELOG.md](../../CHANGELOG.md), GDC Core section (in French, release notes in English).
+- Version history: [CHANGELOG.md](../CHANGELOG.md), GDC Core section (in French, release notes in English).
 
 ## Bundled addons (dependencies)
 
@@ -28,7 +28,7 @@ The common base of every Arma Reforger game of the Grèce de canards community: 
 - ACE Radio's `ActivateVON` would run before Coalition VON's and turn the vanilla voice chat back on;
 - ACE Medical's `UpdateConsciousness` would replace Reforger Lobby's.
 
-The addon supervision checks it (`Tools/ModSync/mod_supervision.py order`).
+The addon supervision checks it (`Tools/ModSync/mod_supervision.py order`, in the GDC_AR_Mods repository).
 
 ## Settings built into GDC Core
 
@@ -45,4 +45,4 @@ The addon supervision checks it (`Tools/ModSync/mod_supervision.py order`).
 
 ## License
 
-Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Except the CPC badge (`UI/Thumbnails/cpc_badge.*` and `thumbnail.png`), derived from the *Canard PC* magazine and used with its permission: not covered by this licence. Details and exceptions: [LICENSING.md](../../LICENSING.md).
+Arma Public License Share Alike (APL-SA), © 2025-2026 tanin69 / Grèce de canards. Except the CPC badge (`UI/Thumbnails/cpc_badge.*` and `thumbnail.png`), derived from the *Canard PC* magazine and used with its permission: not covered by this licence. Details and exceptions: [LICENSING.md](../LICENSING.md).
