@@ -4,7 +4,7 @@ Base addon of the GDC modset: dependencies of every GDC server, shared settings 
 
 - [Documentation of the mod](GDC_AR_Core/README.md)
 - [Changelog](CHANGELOG.md): versions published on the Workshop
-- [Backlog](BACKLOG.md): work to do (French)
+- [Backlog](BACKLOG.md): work to do
 - [Licensing](LICENSING.md): APL-SA and the exceptions
 
 The tools to test and publish it are in [GDC_AR_Mods](https://github.com/GdC-Framework/GDC_AR_Mods): clone both in the same parent folder.

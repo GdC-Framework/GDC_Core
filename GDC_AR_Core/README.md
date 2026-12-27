@@ -5,7 +5,7 @@ English | [Français](README.fr.md)
 The common base of every Arma Reforger game of the Grèce de canards community: the addons everybody loads, and the game settings specific to GDC.
 
 - Workshop: https://reforger.armaplatform.com/workshop/663710CD8BEB01D4-GDCARCore
-- Version history: [CHANGELOG.md](../CHANGELOG.md), GDC Core section (in French, release notes in English).
+- Version history: [CHANGELOG.md](../CHANGELOG.md), GDC Core section.
 
 ## Bundled addons (dependencies)
 
