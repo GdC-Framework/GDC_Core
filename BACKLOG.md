@@ -1,9 +1,9 @@
 # Backlog
 
-Travaux à faire sur GDC Core, sans ordre de priorité imposé. Un point terminé est retiré d'ici ; s'il est publié, il passe dans le [changelog](CHANGELOG.md).
+Work to do on GDC Core, in no particular order. A finished item is removed from here; once published, it goes to the [changelog](CHANGELOG.md).
 
 ## GDC Core
 
-- Réintégrer **Fixed Load Casualty Vehicles** : surcharge de `Vehicle_base.et` (tout véhicule peut recevoir un blessé) et script à réécrire. Le sien charge le blessé dans une place patient puis aussi dans une place passager, en validant l'action deux fois.
-- Non testé automatiquement : la grenade dégoupillée qui tombe quand un joueur perd connaissance.
-- Retirer les 14 écrans de chargement de mission restants (`UI/MissionLoadingScreens/`, png + edds + meta) après avoir prévenu les MM. Depuis le 19/12/2026, les missions de tanin69 pointent vers des copies dans GDC Missions (nouveaux GUID) ; les écrans restent dans Core pour les missions construites hors du dépôt, qui perdront leur écran au retrait. Les 5 écrans que n'utilisait aucune mission du dépôt ont déjà été supprimés.
+- Bring back **Fixed Load Casualty Vehicles**: override of `Vehicle_base.et` (any vehicle can take a casualty) and a script to rewrite. The original loads the casualty into a patient seat, then into a passenger seat as well, by validating the action twice.
+- Not tested automatically: the live grenade that drops when a player loses consciousness.
+- Remove the 14 remaining mission loading screens (`UI/MissionLoadingScreens/`, png + edds + meta) after telling the mission makers. Since 2026-12-19, tanin69's missions point to copies in GDC Missions (new GUIDs); the screens stay in Core for the missions built outside the repository, which will lose their screen when they are removed. The 5 screens that no mission of the repository used have already been deleted.
